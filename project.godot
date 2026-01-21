@@ -1,0 +1,15 @@
+config_version=4
+
+[application]
+
+config/name="SimpleGodotGame"
+run/main_scene="res://Main.tscn"
+
+[display]
+
+window/size/width=1024
+window/size/height=600
+
+[rendering]
+
+environment/default_environment="res://default_env.tres"
